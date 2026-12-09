@@ -5,12 +5,24 @@
 	
 
 ## B3_predict_shares by, Bruno Geraldine
-	ps.: This project ranges from data ingestion for treatment and analysis, as well as the use of machine learning algorithms for value regression.
- 
-This project envisages PETR4 assets belonging to the Petrobras company only for use in the application of the TensorFlow-Keras machine learning algorithm, which can be replicated to any other asset for the purpose of developing linear regression skills in time series and therefore does not have the Instructional nature for advice on buying and/or selling assets on the stock exchange. If you decide to follow this project as a guide for financial transactions, know that you will do it of your own free will and the risks will be yours alone and exclusive.
+
+	**Project Overview:
+	This project covers the end-to-end process of financial time series data ingestion, processing, exploratory analysis, visualization,
+	and predictive modeling.
+	It explores different Machine Learning approaches for financial time series forecasting, including an LSTM neural network implemented
+	with TensorFlow/Keras and a Prophet-based forecasting model used in the Streamlit application.
+	The project also includes a regression analysis using Scikit-Learn's MLPRegressor to compare predicted and actual values.
+	This project envisages PETR4 assets belonging to the Petrobras company only for use in the application of the TensorFlow-Keras machine learning algorithm, 
+	which can be replicated to any other asset for the purpose of developing linear regression skills in time series and therefore does not have
+	the Instructional nature for advice on buying and/or selling assets on the stock exchange. If you decide to follow this project as a guide for financial transactions, 
+	know that you will do it of your own free will and the risks will be yours alone and exclusive.**
  
 
-## Graphical representation of the forecast result with LSTM TensorFlow:
+## LSTM Model – TensorFlow/Keras
+
+This section presents the results of the LSTM neural network developed using TensorFlow/Keras as part of the project's time series forecasting experiments.
+
+The following visualizations illustrate the model validation process and its forecasting results.
 	
 ## Model Validation:
 
@@ -38,13 +50,34 @@ This project envisages PETR4 assets belonging to the Petrobras company only for 
 </p>
 
 	
-## Comparing between predicted values X actual values after aplied linear regress with MLPRegressor from ScikitLearn.
+## Predicted vs. Actual Values – MLPRegressor (Scikit-Learn)
+
+This section presents a comparison between predicted and actual values using Scikit-Learn's MLPRegressor, providing an additional regression-based evaluation of the forecasting results.
 	
 <p align="center">
 	<img width="1000" height="300" src="https://github.com/BrunoGeraldine/B3_Prediction_share_bmg_2023/assets/87772120/cbfcd99c-ed65-45c4-9444-ddfb720f44fe"
 </p>
 
 ___________________________________________________________________________________________________________________________________________________
+
+## Streamlit Application – Prophet Forecasting Model
+
+Although the project includes an LSTM implementation using TensorFlow/Keras, the current Streamlit application uses Facebook Prophet for time series forecasting.
+
+The application retrieves historical stock market data through Yahoo Finance (`yfinance`) and uses the closing price (`Close`) as the target variable.
+
+The forecasting workflow consists of:
+
+1. Retrieving historical stock market data.
+2. Preparing the dataset by selecting the date and closing price.
+3. Renaming the columns to `ds` and `y`, as required by Prophet.
+4. Training the Prophet forecasting model.
+5. Generating future business-day predictions based on the selected forecasting horizon.
+6. Displaying predicted values, confidence intervals, and forecast components through interactive visualizations.
+
+The application allows users to select a stock and define a forecasting horizon ranging from 10 to 90 business days.
+
+**Important distinction:** The LSTM model documented in this repository and the Prophet model used by the current Streamlit application are separate implementations. The application should therefore not be described as an LSTM-based deployment.
 
 ## Defining and guiding buying and/or selling with Bollinger Band and MACD
 	
@@ -82,7 +115,9 @@ The main objective of this work is to present my technical skills in data proces
 
 years 2012 to 2023
 
-[Working App](https://brunogeraldine-b3-prediction-share-bmg-2023-app-xnqaix.streamlit.app/)
+**Live Streamlit Application – Prophet-based Forecasting**
+
+[Open the Streamlit Application](https://brunogeraldine-b3-prediction-share-bmg-2023-app-xnqaix.streamlit.app/)
 
 [B3 times series - Data](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/mercado-a-vista/series-historicas/)
 
